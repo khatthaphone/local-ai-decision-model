@@ -1,0 +1,6 @@
+{
+  "name": "Decide Offline",
+  "description": "On-device AI decision-making showcase powered by MediaPipe Decision Maker running completely offline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

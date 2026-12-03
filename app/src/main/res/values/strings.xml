@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Decide Offline</string>
+    <string name="app_subtitle">On-Device MediaPipe Decision Maker</string>
+    <string name="status_online">ONLINE</string>
+    <string name="status_offline">OFFLINE</string>
+    <string name="model_ready">Model ready</string>
+    <string name="model_checking">Checking model…</string>
+    <string name="model_loading">Loading model…</string>
+    <string name="model_downloading">Downloading model…</string>
+    <string name="model_error">Model error</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_back">Navigate back</string>
+    <string name="action_run_again">Run again</string>
+    <string name="action_run_all">Run all</string>
+    <string name="action_take_photo">Take photo</string>
+    <string name="action_pick_photo">Pick photo</string>
+    <string name="demo_emoji_title">Emoji Reply</string>
+    <string name="demo_camera_title">Camera Classifier</string>
+    <string name="demo_voice_title">Smart Home Voice</string>
+    <string name="demo_reviews_title">Review Stars</string>
+    <string name="demo_checklist_title">Photo Checklist</string>
+</resources>
